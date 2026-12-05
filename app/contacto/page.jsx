@@ -11,7 +11,7 @@ function ContactPage() {
     // Números de WhatsApp
     const whatsappNumbers = [
         {
-            number: '573116095224',
+            number: '573213062852',
             label: 'Ventas al por mayor'
         }
     ];
@@ -155,7 +155,7 @@ function ContactPage() {
                                         href="tel:+573213062852"
                                         className="text-azul hover:text-amarillo transition-colors duration-300 group/link flex items-center gap-3"
                                     >
-                                        <span>+57 321 306 2852</span>
+                                        <span>+57 321 3062852</span>
                                         <span className="text-sm text-gray-500 group-hover/link:translate-x-1 transition-transform duration-300">(Ventas)</span>
                                     </a>
                                 </li>

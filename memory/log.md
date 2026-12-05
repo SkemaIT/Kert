@@ -10,6 +10,13 @@ Registro cronológico de todo lo que ocurre en el proyecto. Cada entrada usa el 
 
 ---
 
+## [2026-12-04] fix | Unificación de número de teléfono
+
+**Operación**: Reemplazo de todos los números de teléfono del sitio por uno solo: `+57 321 3062852`.
+**Archivos**: `components/Footer.jsx`, `components/ProductClient.jsx`, `components/testimonios.jsx`, `app/layout.jsx`, `app/page.jsx`, `app/contacto/page.jsx`, `app/materiales/page.jsx`, `app/coleccion/page.jsx`, `app/terminos-y-condiciones/page.jsx`, `.impeccable/design.json`.
+**Wiki afectado**: `sessions/current.md` (nueva sesión), `sessions/2026-07-13.md` (archivada), `tasks/current.md` (tarea completada), `log.md`.
+**Resultado**: Números anteriores (`+57 311 609 5224`, `+57 322 300 6013`) eliminados del código. Enlaces `tel:` y `wa.me` apuntan a `573213062852`. `pnpm build` exitoso.
+
 ## [2026-07-13] schema | Integración del patrón LLM Wiki
 
 **Operación**: Incorporación del patrón LLM Wiki a la memoria del proyecto.

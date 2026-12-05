@@ -216,7 +216,7 @@ function ProductClient({ product, iconName }) {
                   const message = refStr
                     ? `Hola Kert, me gustaría cotizar un pedido personalizado de ${productName} (Ref. ${refStr})`
                     : `Hola Kert, me gustaría cotizar un pedido personalizado de ${productName}`;
-                  window.open(`https://wa.me/+573116095224?text=${encodeURIComponent(message)}`, '_blank');
+                  window.open(`https://wa.me/+573213062852?text=${encodeURIComponent(message)}`, '_blank');
                 }}
                 className="bg-azul hover:bg-azul/95 text-white px-6 py-2 rounded-full cursor-pointer"
               >

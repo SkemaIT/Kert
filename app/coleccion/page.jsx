@@ -184,7 +184,7 @@ export default function ColeccionPage() {
               whileTap={{ scale: 0.95 }}
               className="bg-white/10 text-white px-8 py-4 rounded-full text-lg font-semibold flex items-center gap-2 hover:bg-white/20 transition-all duration-300 backdrop-blur-sm cursor-pointer"
               onClick={() =>
-                window.open("https://wa.me/+573116095224", "_blank")
+                window.open("https://wa.me/+573213062852", "_blank")
               }
             >
               Contactar por WhatsApp
@@ -261,7 +261,7 @@ export default function ColeccionPage() {
                 className="flex-shrink-0"
               >
                 <motion.a
-                  href="https://wa.me/573116095224"
+                  href="https://wa.me/573213062852"
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.03, y: -2 }}
@@ -482,7 +482,7 @@ export default function ColeccionPage() {
                   <motion.button
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
-                    onClick={() => window.open("https://wa.me/+573116095224", "_blank")}
+                    onClick={() => window.open("https://wa.me/+573213062852", "_blank")}
                     className="w-full mt-2 bg-amarillo/10 hover:bg-amarillo text-amarillo hover:text-azul border border-amarillo/20 hover:border-amarillo px-4 py-3 rounded-xl text-sm font-semibold transition-all duration-300 cursor-pointer"
                   >
                     Consultar precio
@@ -516,7 +516,7 @@ export default function ColeccionPage() {
               whileTap={{ scale: 0.95 }}
               className="bg-amarillo text-azul px-12 py-4 rounded-full text-lg font-semibold inline-flex items-center gap-2 hover:bg-amarillo/90 transition-all duration-300 shadow-lg hover:shadow-amarillo/20"
               onClick={() =>
-                window.open("https://wa.me/+573116095224", "_blank")
+                window.open("https://wa.me/+573213062852", "_blank")
               }
             >
               Contactar <ArrowRight className="w-5 h-5" />

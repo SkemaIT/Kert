@@ -1,47 +1,50 @@
 ---
 tags: [memoria/sesion]
-date: 2026-07-13
+date: 2026-12-04
 tipo: sesion
 estado: activa
 ---
 
 # Sesión actual
 
-**Fecha**: 2026-07-13
-**Rama**: `fix/dominio-www-unificado`
-**Objetivo**: Corregir errores SEMrush de "Hreflang redirect (308)" y "Sitemap Redirect" unificando todas las URLs del dominio a `www.creacionkert.com`.
+**Fecha**: 2026-12-04
+**Rama**: `fix/unificar-telefonos`
+**Objetivo**: Reemplazar todos los números de teléfono del sitio por uno solo: `+57 321 3062852`.
 
 ---
 
 ## Resumen
 
 ### Problema
-SEMrush reportó 34 errores:
-- **17 "Hreflang redirect (308)"** — los tags hreflang apuntaban a `creacionkert.com` (sin www) que redirect 308 a `www.creacionkert.com`
-- **17 "Sitemap Redirect"** — el sitemap generaba URLs sin www que redirigían
-
-Causa raíz: todo el sitio usaba `https://creacionkert.com` (sin www) en canónicos, OG, JSON-LD, breadcrumbs y sitemap, pero el dominio con www es el que sirve el contenido (redirect 308 de Vercel de no-www → www).
+El sitio tenía tres números distintos usados sin un criterio claro:
+- `+57 321 306 2852` — teléfono de ventas (contacto, footer, JSON-LD)
+- `+57 311 609 5224` — WhatsApp principal (todos los CTAs)
+- `+57 322 300 6013` — teléfono adicional (footer, términos)
 
 ### Cambios realizados
-Se aplicó `replaceAll` de `https://creacionkert.com` → `https://www.creacionkert.com` en **21 archivos**:
+Se unificó todo a `+57 321 3062852` (enlaces `tel:` y `wa.me` → `573213062852`):
 
-| Categoría | Archivos |
-|-----------|----------|
-| Root layout | `app/layout.jsx` |
-| Colección | `app/coleccion/layout.jsx` |
-| Categorías (x7) | `maletas/`, `rinoneras/`, `bolsos/`, `bolsos-multiuso/`, `bolsas-cambrel/`, `bolsas-tela/`, `otros/` |
-| Productos (x7) | `*/[name-title]/page.jsx` |
-| Otras páginas | `contacto/`, `materiales/`, `sobre-nosotros/`, `politica-de-privacidad/`, `terminos-y-condiciones/` |
-| Sitemap | `app/sitemap.js` |
+| Archivo | Cambio |
+|---------|--------|
+| `components/Footer.jsx` | Un solo teléfono (se eliminó el segundo), WhatsApp actualizado |
+| `components/ProductClient.jsx` | CTA de WhatsApp |
+| `components/testimonios.jsx` | CTA de WhatsApp |
+| `app/layout.jsx` | `phoneNumber` del botón flotante |
+| `app/page.jsx` | JSON-LD FAQ + CTA de WhatsApp |
+| `app/contacto/page.jsx` | Array de WhatsApp y teléfono visible |
+| `app/materiales/page.jsx` | 2 CTAs de WhatsApp |
+| `app/coleccion/page.jsx` | 4 CTAs de WhatsApp |
+| `app/terminos-y-condiciones/page.jsx` | Teléfonos de contacto |
+| `.impeccable/design.json` | Enlace de WhatsApp del snapshot de diseño |
 
 ### Verificación
-- `pnpm build` → compilación exitosa, 0 errores
-- `rg "https://creacionkert\.com"` → 0 ocurrencias restantes sin www
+- `rg "573116095224|573223006013"` → 0 ocurrencias en código (solo quedan en la auditoría histórica)
+- `pnpm build` → compilación exitosa
+- `pnpm lint` → falla por problema pre-existente de ESLint 10 + `@eslint/eslintrc` (no relacionado)
 
 ## Pendiente
-- Hacer deploy a producción
-- Verificar en SEMrush que los errores se resolvieron
+- Revisar cambios en el navegador
 - Preguntar antes de hacer merge a `main`
 
 ---
-**Sesiones anteriores**: [[2026-06-14|SEO integral (2026-06-14)]] · [[2026-06-13|Rediseño materiales + auditoría (2026-06-13)]]
+**Sesiones anteriores**: [[2026-07-13|Dominio www unificado (2026-07-13)]] · [[2026-06-14|SEO integral (2026-06-14)]] · [[2026-06-13|Rediseño materiales + auditoría (2026-06-13)]]

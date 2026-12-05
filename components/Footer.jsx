@@ -98,12 +98,9 @@ export default function Footer() {
                                     <Phone size={16} className="text-amarillo" />
                                 </div>
                                 <div>
-                                    <p className="font-medium text-sm">Teléfonos</p>
+                                    <p className="font-medium text-sm">Teléfono</p>
                                     <a href="tel:+573213062852" className="text-gray-300 hover:text-amarillo transition-colors duration-300 block text-sm">
-                                        +57 321 306 2852
-                                    </a>
-                                    <a href="tel:+573223006013" className="text-gray-300 hover:text-amarillo transition-colors duration-300 block text-sm">
-                                        +57 322 300 6013
+                                        +57 321 3062852
                                     </a>
                                 </div>
                             </div>
@@ -115,7 +112,7 @@ export default function Footer() {
                                 <div>
                                     <p className="font-medium text-sm">WhatsApp</p>
                                     <a 
-                                        href="https://wa.me/573116095224" 
+                                        href="https://wa.me/573213062852" 
                                         target="_blank" 
                                         rel="noopener noreferrer" 
                                         className="text-gray-300 hover:text-amarillo transition-colors duration-300 block text-sm"

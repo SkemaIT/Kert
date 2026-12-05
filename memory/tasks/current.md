@@ -38,7 +38,7 @@ estado: activo
 - [ ] Agregar focus trap en menú móvil (Navbar)
 - [ ] Agregar skip-to-content link
 - [ ] Renombrar `route_excuide` → `route_exclude`
-- [ ] Revisar y unificar números de teléfono con contexto de uso
+- [x] Revisar y unificar números de teléfono con contexto de uso
 
 ## Backlog
 
