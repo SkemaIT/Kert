@@ -175,7 +175,7 @@ export default function RootLayout({ children }) {
 
         <WhatsappButton
           message="¡Hola! Quisiera más información."
-          phoneNumber="+573116095224"
+          phoneNumber="+573213062852"
         />
       </body>
     </html>

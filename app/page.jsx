@@ -66,7 +66,7 @@ export default function Home() {
                 "name": "¿Cómo puedo solicitar una cotización?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Puedes contactarnos directamente por WhatsApp al +57 311 609 5224, por teléfono al +57 321 306 2852, o por correo electrónico a contacto@creacionkert.com para recibir una cotización personalizada."
+                  "text": "Puedes contactarnos directamente por WhatsApp o teléfono al +57 321 3062852, o por correo electrónico a contacto@creacionkert.com para recibir una cotización personalizada."
                 }
               }
             ]
@@ -151,7 +151,7 @@ export default function Home() {
                 }}
               >
                 <motion.a
-                  href="https://wa.me/573116095224"
+                  href="https://wa.me/573213062852"
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.03, y: -2 }}

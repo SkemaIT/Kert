@@ -307,7 +307,7 @@ export default function TerminosCondiciones() {
             </p>
             <ul className="space-y-2">
               <li>Correo electrónico: <a href="mailto:contacto@creacionkert.com" className="text-amarillo hover:underline">contacto@creacionkert.com</a></li>
-              <li>Teléfono: +57 321 306 2852 o +57 322 300 6013</li>
+              <li>Teléfono: +57 321 3062852</li>
               <li>Dirección: Carrera 29B bis N.1 A-70</li>
             </ul>
           </section>

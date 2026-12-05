@@ -103,7 +103,7 @@ export default function Testimonios() {
                         ¿Quieres ser parte de nuestra historia de éxito?
                     </p>
                     <button 
-                    onClick={() => window.open('https://wa.me/+573116095224', '_blank')}
+                    onClick={() => window.open('https://wa.me/+573213062852', '_blank')}
                     className="bg-azul hover:bg-azul/90 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 hover:shadow-lg hover:shadow-azul/20">
                         Contáctanos hoy
                     </button>
